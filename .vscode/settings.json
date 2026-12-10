@@ -1,0 +1,15 @@
+{
+  "sqltools.connections": [
+    {
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "localhost",
+      "port": 5432,
+      "driver": "PostgreSQL",
+      "name": "Savora Local",
+      "database": "savora_db",
+      "username": "postgres",
+      "password": "dhamu@2006"
+    }
+  ]
+}
